@@ -1,0 +1,15 @@
+id: EC0003
+preferred_term: Condition indicator
+alternative_terms: []
+definition: A condition variable expressed relative to specified reference levels.
+category: Metrics
+status: draft
+definition_type: proposed
+source: []
+related_concepts:
+- EC0002
+- EC0004
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Illustrative draft; requires scientific review.

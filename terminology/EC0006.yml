@@ -1,0 +1,13 @@
+id: EC0006
+preferred_term: Truncation
+alternative_terms: []
+definition: Restriction of transformed values to specified bounds.
+category: Methods
+status: draft
+definition_type: proposed
+source: []
+related_concepts: []
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Illustrative draft; requires scientific review.

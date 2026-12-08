@@ -1,0 +1,110 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "preferred_term",
+    "alternative_terms",
+    "definition",
+    "category",
+    "status",
+    "definition_type",
+    "source",
+    "related_concepts",
+    "broader_concepts",
+    "introduced_in",
+    "modified_in",
+    "usage_note"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^EC[0-9]{4,}$"
+    },
+    "preferred_term": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alternative_terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "definition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "accepted",
+        "deprecated"
+      ]
+    },
+    "definition_type": {
+      "enum": [
+        "adopted",
+        "adapted",
+        "proposed"
+      ]
+    },
+    "source": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "year": {
+            "type": "integer"
+          },
+          "section": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "related_concepts": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^EC[0-9]{4,}$"
+      }
+    },
+    "broader_concepts": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^EC[0-9]{4,}$"
+      }
+    },
+    "introduced_in": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "modified_in": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "usage_note": {
+      "type": "string"
+    }
+  }
+}

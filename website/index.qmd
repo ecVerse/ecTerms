@@ -1,0 +1,9 @@
+---
+title: "Ecosystem condition accounting terminology"
+---
+
+**ecTerms** is a proposed shared vocabulary for ecosystem condition accounting, part of ecVerse.
+
+The initial entries are illustrative drafts, not agreed definitions. Browse the [terminology](terminology.qmd), read the [version policy](versions.qmd), or learn how to [contribute](governance.qmd).
+
+Download the vocabulary as [CSV](downloads/terminology.csv) or [JSON](downloads/terminology.json).

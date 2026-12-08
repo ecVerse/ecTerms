@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the specific archived version of this vocabulary."
+title: "ecTerms: Ecosystem condition accounting terminology"
+type: dataset
+authors:
+  - name: ecTerms contributors
+version: 0.1.0
+license: CC-BY-4.0

@@ -1,0 +1,9 @@
+.Rhistory
+.Rproj.user/
+.RData
+website/.quarto/
+website/_site/
+website/terms/
+website/downloads/
+website/terminology-table.qmd
+website/version-nav.html

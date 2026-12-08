@@ -1,0 +1,23 @@
+name: Change a definition
+description: Propose a revision to an existing concept
+title: '[Change a definition]: '
+body:
+- type: input
+  id: term
+  attributes:
+    label: Term or concept ID
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposal or issue
+    description: Provide proposed wording, language if relevant, and context.
+  validations:
+    required: true
+- type: textarea
+  id: rationale
+  attributes:
+    label: Rationale and references
+  validations:
+    required: true

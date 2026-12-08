@@ -1,0 +1,9 @@
+---
+title: "Versions and citation"
+---
+
+Use the version selector to navigate between development and published snapshots. The development version may change without notice. Published vocabulary data are identified by Git tags and archived through Zenodo after integration is configured.
+
+Cite the exact version-specific DOI when available. See the repository release notes for changes. The concept DOI refers to the evolving resource rather than a particular version.
+
+Patch releases correct wording without changing meaning; minor releases add compatible concepts; major releases may change semantics. Before 1.0.0, breaking changes are documented explicitly.

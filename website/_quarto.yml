@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - downloads/**
+website:
+  title: ecTerms
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: terminology.qmd
+        text: Terminology
+      - href: versions.qmd
+        text: Versions
+      - href: governance.qmd
+        text: Governance
+  search: true
+format:
+  html:
+    theme: cosmo
+    toc: true
+    include-before-body: version-nav.html
+execute:
+  echo: false
+  warning: false

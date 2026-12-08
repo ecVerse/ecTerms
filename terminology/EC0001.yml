@@ -1,0 +1,13 @@
+id: EC0001
+preferred_term: Ecosystem condition
+alternative_terms: []
+definition: The quality of an ecosystem described through its characteristics.
+category: Core concepts
+status: draft
+definition_type: proposed
+source: []
+related_concepts: []
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Illustrative draft; requires scientific review.

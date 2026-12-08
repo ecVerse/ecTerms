@@ -1,0 +1,23 @@
+name: Suggest a translation
+description: Propose terminology in another language
+title: '[Suggest a translation]: '
+body:
+- type: input
+  id: term
+  attributes:
+    label: Term or concept ID
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposal or issue
+    description: Provide proposed wording, language if relevant, and context.
+  validations:
+    required: true
+- type: textarea
+  id: rationale
+  attributes:
+    label: Rationale and references
+  validations:
+    required: true

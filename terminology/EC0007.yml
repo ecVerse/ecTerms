@@ -1,0 +1,16 @@
+id: EC0007
+preferred_term: Spatial compensation
+alternative_terms: []
+definition: The extent to which values in one spatial unit offset values in another
+  during aggregation.
+category: Methods
+status: draft
+definition_type: proposed
+source: []
+related_concepts:
+- EC0005
+- EC0006
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Illustrative draft; requires scientific review.

@@ -1,0 +1,9 @@
+---
+title: "Governance and contributions"
+---
+
+Propose changes through GitHub issues. Discuss definitions, references and rationale openly before submitting a pull request. Maintainers review changes before publication.
+
+Definitions may be adopted, adapted or proposed; status is independently recorded as draft, accepted or deprecated. Permanent concept IDs are never reused. Original content is CC BY 4.0; external material is subject to its own rights.
+
+The initial governance model is provisional and should be agreed with contributors before formal adoption.

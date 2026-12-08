@@ -1,0 +1,14 @@
+id: EC0002
+preferred_term: Condition variable
+alternative_terms: []
+definition: A quantitative measure of an ecosystem characteristic.
+category: Metrics
+status: draft
+definition_type: proposed
+source: []
+related_concepts:
+- EC0001
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Illustrative draft; requires scientific review.

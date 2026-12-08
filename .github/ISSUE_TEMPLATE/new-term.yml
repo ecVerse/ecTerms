@@ -1,0 +1,17 @@
+name: Propose a new term
+description: Suggest a new concept and definition
+title: '[Propose a new term]: '
+body:
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposal or issue
+    description: Provide proposed wording, language if relevant, and context.
+  validations:
+    required: true
+- type: textarea
+  id: rationale
+  attributes:
+    label: Rationale and references
+  validations:
+    required: true

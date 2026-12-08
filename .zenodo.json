@@ -1,0 +1,16 @@
+{
+  "title": "ecTerms: Ecosystem condition accounting terminology",
+  "description": "A versioned vocabulary for ecosystem condition accounting. Initial content is illustrative and subject to review.",
+  "creators": [
+    {
+      "name": "ecTerms contributors"
+    }
+  ],
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ecosystem accounting",
+    "terminology",
+    "ecosystem condition"
+  ]
+}
