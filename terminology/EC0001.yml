@@ -1,13 +1,22 @@
 id: EC0001
 preferred_term: Ecosystem condition
 alternative_terms: []
-definition: The quality of an ecosystem described through its characteristics.
+abbreviation: EC
+translations:
+  nb:
+    preferred_term: Økologisk tilstand
+definition: |
+  Ecosystem condition is the quality of an ecosystem 
+  measured in terms of its abiotic and biotic characteristics-
 category: Core concepts
 status: draft
-definition_type: proposed
-source: []
+definition_type: adopted
+source: 
+  - title: SEEA EA 
+    section: §5.2
+    year: 2024
 related_concepts: []
 broader_concepts: []
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: 

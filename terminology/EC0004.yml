@@ -1,14 +1,26 @@
 id: EC0004
 preferred_term: Reference level
-alternative_terms: []
-definition: A benchmark value used to interpret a condition variable.
+alternative_terms: Reference value
+translations:
+  nb:
+    preferred_term: Skaleringsverdi
+abbreviation: RL
+definition: Reference levels are variable values that act as anchoring points to specific values on the indicator scale, and are used to convert variables into indicators.
 category: Reference conditions
 status: draft
-definition_type: proposed
-source: []
+definition_type: adapted
+source:
+  - title: SELINA D3.3 Report on definition of reference conditions that describe good ecosystem condition
+    year: 2026
+    url: https://zenodo.org/records/18419129
+  - title: SEEA EA
+    year: 2024
+    section: '5.65'
 related_concepts:
 - EC0003
-broader_concepts: []
+broader_concepts: 
+  - EC0008
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: |
+  There can be two or more RLs per indicator, and they are distinguished with a special notation, viz. Xn, where n is the corresponding indicator value times 100. For example, X0 and X100 refer to variable values coded as 0 or 1 on the indicator scale, respectively (sometimes called the lower and upper RLs). The X60 sometimes hold a special meaning: In the WFD and in some applications of SEEA EA, the value 0.6 on the indicator scale represents the boundary, or threshold, between good and reduced condition. Defining X60, or any RL other than X0 and X100, is one way to quantitatively describe a non-linear relationship between the variable and ecosystem condition.

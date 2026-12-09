@@ -1,0 +1,25 @@
+id: EC0010
+preferred_term: Transformation
+alternative_terms: []
+abbreviation: trans.
+translations:
+  nb:
+    preferred_term: Transformering
+definition: |
+  Remapping of indicator values on the unit interval 
+  to new values on the same interval 
+  to introduce non-linearity in how variable values are represented by the indicator, 
+  and non-linearity in the relationship between the variable and ecosystem condition.
+category: Methods
+status: draft
+definition_type: adopted
+source: 
+  - title: 
+    section: 
+    year: 
+related_concepts: []
+broader_concepts:
+  - EC0009
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Multiple functions are available, such as piecewise-linear, power or sigmoid transformations. 

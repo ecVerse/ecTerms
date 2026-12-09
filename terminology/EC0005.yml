@@ -1,13 +1,23 @@
 id: EC0005
 preferred_term: Spatial aggregation
-alternative_terms: []
+alternative_terms: 
+  - Horisontal aggregation
+  - Upscaling
+abbreviation: sp.agg.
+translations:
+  nb:
+    preferred_term: Romlig aggregering
 definition: Combination of measurements across spatial units.
 category: Methods
 status: draft
-definition_type: proposed
+definition_type: synthesised
 source: []
 related_concepts: []
 broader_concepts: []
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: |
+  Spatial (sometimes called horizontal) aggregation is the process of summarising 
+  data from different sub-areas and taking this new value as the value for all
+  constituent sub-areas. It means going from fine-resolution data to less fine or 
+  coarse-resolution data. 

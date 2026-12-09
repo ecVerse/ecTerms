@@ -1,0 +1,23 @@
+id: EC0013
+preferred_term: Temporal aggregation
+alternative_terms: []
+abbreviation: temp.agg.
+translations:
+  nb:
+    preferred_term: Tidsmessig aggregering
+definition: |
+  Refers to operations involved in combining data from different time points or periods to represent 
+  a single temporal period (e.g. an accounting period or a growing season).
+category: Methods
+status: draft
+definition_type: synthesised
+source: 
+  - title: 
+    section: 
+    year: 
+related_concepts:
+  - EC0005
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: ...

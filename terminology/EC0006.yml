@@ -1,13 +1,18 @@
 id: EC0006
 preferred_term: Truncation
-alternative_terms: []
-definition: Restriction of transformed values to specified bounds.
+abbreviation: trunc.
+alternative_terms: Clamping
+translations:
+  nb:
+    preferred_term: Trunkering
+definition: Replacing values above 1 and below 0, to be either 1 or 0, respectively.
 category: Methods
 status: draft
-definition_type: proposed
+definition_type: synthesised
 source: []
 related_concepts: []
-broader_concepts: []
+broader_concepts:
+  - EC0009
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: 

@@ -1,14 +1,21 @@
 id: EC0002
 preferred_term: Condition variable
-alternative_terms: []
-definition: A quantitative measure of an ecosystem characteristic.
+alternative_terms: 
+abbreviation:
+translations:
+  nb:
+    preferred_term: Tilstandsindikator
+definition: Ecosystem condition variables are quantitative metrics describing individual characteristics of an ecosystem asset.
 category: Metrics
 status: draft
-definition_type: proposed
-source: []
+definition_type: adopted
+source: 
+  - title: SEEA EA 
+    section: §5.41
+    year: 2024
 related_concepts:
-- EC0001
+- EC0003
 broader_concepts: []
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: Variables are typically either in percentages or fractions, or as raw biophysical units, such as biomass or density.

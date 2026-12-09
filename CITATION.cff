@@ -3,6 +3,12 @@ message: "Please cite the specific archived version of this vocabulary."
 title: "ecTerms: Ecosystem condition accounting terminology"
 type: dataset
 authors:
-  - name: ecTerms contributors
+ - given-names: Anders
+   family-names: Kolstad
+   email: anders.kolstad@nina.no
+   affiliation: Norwegian Institute for Nature Reseach
+   orcid: 'https://orcid.org/0000-0002-9623-9491'
 version: 0.1.0
 license: CC-BY-4.0
+date-released: 2026
+url: 'https://ecverse.github.io/ecTerms/'

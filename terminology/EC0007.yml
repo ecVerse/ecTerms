@@ -1,11 +1,14 @@
 id: EC0007
 preferred_term: Spatial compensation
 alternative_terms: []
-definition: The extent to which values in one spatial unit offset values in another
-  during aggregation.
+abbreviation:
+translations:
+  nb:
+    preferred_term: Romlig kompensasjon
+definition: The ability of variable values above X100 in some areas, to compensate for values below X100 elsewhere (assuming X0 < X100).
 category: Methods
 status: draft
-definition_type: proposed
+definition_type: synthesised
 source: []
 related_concepts:
 - EC0005
@@ -13,4 +16,4 @@ related_concepts:
 broader_concepts: []
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: The amount of (spatial) compensation is a continuum, from low to high. In the specific usage inside ecVerse, high compensation means that a very low condition variable value in one area can be more easily cancelled out by a variable value that is above X100, than one that is exactly at X100 (given X100 > X0).  

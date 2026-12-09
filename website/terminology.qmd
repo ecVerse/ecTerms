@@ -5,8 +5,40 @@ title: "Terminology"
 Search or filter by category, status or definition type. Select a term to see its full record.
 
 ```{r}
+library(dplyr)
 x <- read.csv("downloads/terminology.csv", stringsAsFactors = FALSE)
-x$preferred_term <- sprintf('<a href="terms/%s.html">%s</a>', x$id, htmltools::htmlEscape(x$preferred_term))
-cols <- c("id", "preferred_term", "definition", "category", "status", "definition_type")
-DT::datatable(x[, cols], rownames = FALSE, escape = c(1, 3:6), filter = "top", options = list(pageLength = 15, autoWidth = TRUE), colnames = c("ID", "Term", "Definition", "Category", "Status", "Definition type"))
+x$preferred_term <- sprintf(
+  '<a href="terms/%s.html">%s</a>',
+  x$id,
+  htmltools::htmlEscape(x$preferred_term)
+)
+cols <- c(
+  "id",
+  "preferred_term",
+  "definition",
+  "category",
+  "status",
+  "definition_type"
+)
+x |> select(cols) |>
+    mutate(
+       across(
+          c(category, status, definition_type),
+            as.factor
+        )) |>
+    DT::datatable(
+      rownames = FALSE,
+      escape = c(1, 3:6),
+      filter = "top",
+      options = list(pageLength = 15, autoWidth = TRUE),
+      colnames = c(
+        "ID",
+        "Term",
+        "Definition",
+        "Category",
+        "Status",
+        "Definition type"
+      )
+    )
+
 ```

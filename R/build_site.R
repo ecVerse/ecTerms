@@ -1,9 +1,113 @@
 source("R/export.R")
+
 dir.create("website/terms", showWarnings = FALSE)
+
+# Lookup table for concept names
+term_names <- setNames(
+  vapply(terms, function(x) x$preferred_term, ""),
+  vapply(terms, function(x) x$id, "")
+)
+
+# Convert YAML field names to readable headings
+format_heading <- function(x) {
+  x <- gsub("_", " ", x)
+  paste0(toupper(substr(x, 1, 1)), substring(x, 2))
+}
+
+# Generate links to other concepts
+format_links <- function(ids) {
+  if (!length(ids)) return("*None*")
+
+  ids <- unlist(ids, use.names = FALSE)
+  labels <- unname(term_names[ids])
+
+  labels[is.na(labels)] <- ids[is.na(labels)]
+
+  paste0("- [", labels, "](", ids, ".qmd)")
+}
+
+# Recursively format YAML content as Markdown
+format_value <- function(x, level = 3) {
+
+  if (is.null(x) || length(x) == 0) {
+    return("*Not specified*")
+  }
+
+  if (is.list(x) && !is.null(names(x))) {
+
+    return(unlist(lapply(names(x), function(nm) {
+      c(
+        paste(strrep("#", min(level, 6)), format_heading(nm)),
+        "",
+        format_value(x[[nm]], level + 1),
+        ""
+      )
+    }), use.names = FALSE))
+
+  }
+
+  if (is.list(x)) {
+    return(unlist(lapply(x, function(item) {
+      c(format_value(item, level), "")
+    }), use.names = FALSE))
+  }
+
+  if (length(x) > 1) {
+    return(paste0("- ", x))
+  }
+
+  as.character(x)
+}
+
+# Generate individual concept pages
 for (x in terms) {
-  links <- function(ids) if (length(ids)) paste(sprintf("[%s](%s.qmd)", unlist(ids), unlist(ids)), collapse = ", ") else "None"
-  sources <- if (length(x$source)) vapply(x$source, function(s) paste(unlist(s), collapse = ", "), "") else "No verified source yet."
-  writeLines(c("---", paste0("title: ", jsonlite::toJSON(x$preferred_term, auto_unbox = TRUE)), "---", "", paste0("**Concept ID:** `", x$id, "`"), "", paste0("**Status:** ", x$status, " | **Definition type:** ", x$definition_type), "", "## Definition", x$definition, "", "## Usage notes", x$usage_note, "", "## Alternative terms", paste(unlist(x$alternative_terms), collapse = ", "), "", "## Related concepts", links(x$related_concepts), "", "## Broader concepts", links(x$broader_concepts), "", "## Sources", sources, "", paste0("Introduced in ", x$introduced_in, "; modified in ", x$modified_in, ".")), file.path("website/terms", paste0(x$id, ".qmd")), useBytes = TRUE)
+
+  content <- c(
+    "---",
+    paste0(
+      "title: ",
+      jsonlite::toJSON(x$preferred_term, auto_unbox = TRUE)
+    ),
+    "---",
+    "",
+    paste0("**Concept ID:** `", x$id, "`"),
+    ""
+  )
+
+  # These fields are already displayed above
+  exclude <- c("id", "preferred_term")
+
+  # Fields containing references to other concepts
+  link_fields <- c(
+    "broader_concepts",
+    "narrower_concepts",
+    "related_concepts",
+    "replaced_by"
+  )
+
+  # Iterate through all remaining YAML fields
+  for (field in setdiff(names(x), exclude)) {
+
+    value <- if (field %in% link_fields) {
+      format_links(x[[field]])
+    } else {
+      format_value(x[[field]])
+    }
+
+    content <- c(
+      content,
+      paste("##", format_heading(field)),
+      "",
+      value,
+      ""
+    )
+  }
+
+  writeLines(
+    enc2utf8(content),
+    file.path("website/terms", paste0(x$id, ".qmd")),
+    useBytes = TRUE
+  )
 }
 version <- Sys.getenv("ECTERMS_VERSION", "dev")
 versions <- strsplit(Sys.getenv("ECTERMS_VERSIONS", "dev"), ",", fixed = TRUE)[[1]]

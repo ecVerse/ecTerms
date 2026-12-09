@@ -9,9 +9,22 @@ read_terms <- function() {
     for (key in c("alternative_terms", "source", "related_concepts", "broader_concepts"))
       x[[key]] <- as.list(x[[key]])
     result <- validator(jsonlite::toJSON(x, auto_unbox = TRUE, null = "null"), verbose = TRUE)
-    if (!isTRUE(result)) { print(attr(result, "errors")); stop("Invalid concept: ", files[i]) }
+    if (!isTRUE(result)) {
+      errors <- capture.output(
+       print(attr(result, "errors"))
+     )
+      stop(
+        "Invalid concept: ", files[i],
+        "\n\nValidation errors:\n",
+        paste(errors, collapse = "\n"),
+        call. = FALSE
+       )
+    }
     stopifnot(basename(files[i]) == paste0(x$id, ".yml"))
-    if (x$definition_type != "proposed" && !length(x$source)) stop("Source required: ", x$id)
+    if (x$definition_type %in% c("adopted", "adapted") &&
+      !length(x$source)) {
+        stop("Source required: ", x$id)
+      }
     if (numeric_version(x$modified_in) < numeric_version(x$introduced_in)) stop("Invalid version history: ", x$id)
   }
   ids <- vapply(terms, `[[`, "", "id")

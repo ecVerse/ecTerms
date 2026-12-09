@@ -1,0 +1,30 @@
+id: EC0012
+preferred_term: Spatial prediction
+alternative_terms: []
+abbreviation: 
+translations:
+  nb:
+    preferred_term: ...
+definition: |
+  Spatial prediction refers to any estimation of the value of a variable at an unobserved location, and therefore include both inter- and extraolation.
+category: Methods
+status: draft
+definition_type: synthesised
+source: 
+  - title: 
+    section: 
+    year: 
+related_concepts: []
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: |
+   Interpolation means to fill in the gaps, or to increase the density of the data. 
+   Extrapolation means to expand the spatial extent of the data or beyond the current data range. 
+   There is often no clear boundary between these two operations when applied in ECA as an area may for example be within
+   the geographical range of the current data, but outside the environmental range. 
+   Many different methods are employed for spatial predictions within ECAs, such as statistical
+   models (e.g. regression models) or geostatistical models (e.g. kriging). These methods are
+   more or less sophisticated ways to essentially spread or learn from the available data to
+   give values to areas where there is no data. This is distinct from the process and purpose
+   of spatial aggregation, which seeks to simplify data.

@@ -1,15 +1,22 @@
 id: EC0003
 preferred_term: Condition indicator
 alternative_terms: []
-definition: A condition variable expressed relative to specified reference levels.
+abbreviation:
+translations:
+  nb:
+    preferred_term: Tilstandsindikator
+definition: Ecosystem condition indicators are representation of ecosystem condition on a scale between 0 and 1, where 0 is a detrimented ecosystem state with low ecosystem integrity, and 1 is a high integrity state.  
 category: Metrics
 status: draft
-definition_type: proposed
-source: []
+definition_type: adapted
+source:
+  - title: SEEA EA 
+    section: §5.60
+    year: 2024
 related_concepts:
 - EC0002
 - EC0004
 broader_concepts: []
 introduced_in: 0.1.0
 modified_in: 0.1.0
-usage_note: Illustrative draft; requires scientific review.
+usage_note: SEEA EA define ecosystem condition indicators as "rescaled versions of ecosystem condition" (§5.60). We use a different definition because the term 'rescale' is contested, and because some indicators are created without an initial variable. 

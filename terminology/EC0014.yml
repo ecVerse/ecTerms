@@ -1,0 +1,23 @@
+id: EC0014
+preferred_term: Thematic aggregation
+alternative_terms: Vertical aggregation
+abbreviation: th.agg.
+translations:
+  nb:
+    preferred_term: Tematisk aggregering
+definition: 'The combination of individual ecosystem condition indicators into a composite metric referred to as index (plural: indices)'
+category: Methods
+status: draft
+definition_type: adopted
+source: 
+  - title: SEEA EA
+    section: '5.81'
+    year: 2024
+related_concepts: []
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: |
+  Thematic aggregation can combine the indicators belonging to
+  the same ecosystem type (e.g., rivers) and/or the same ecosystem condition typology
+  class (e.g., chemical condition).

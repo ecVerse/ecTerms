@@ -53,6 +53,10 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/ecterms-pages
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+        extra-packages: |
+          any::dplyr
   deploy:
     needs: build
     runs-on: ubuntu-24.04

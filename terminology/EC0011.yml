@@ -1,0 +1,23 @@
+id: EC0011
+preferred_term: Categorisation
+alternative_terms: []
+abbreviation: cat.
+translations:
+  nb:
+    preferred_term: Kategorisering
+definition: |
+  Categorisation means to divide the indicator scale into discrete subsets (categories), 
+  either based on reference levels, or some other rule (e.g. equal range for each class).
+category: Methods
+status: draft
+definition_type: adopted
+source: 
+  - title: 
+    section: 
+    year: 
+related_concepts: []
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: Categorisation can be used as a type of transformation.
+

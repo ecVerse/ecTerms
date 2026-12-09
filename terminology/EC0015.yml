@@ -1,0 +1,23 @@
+id: EC0015
+preferred_term: Scaling
+alternative_terms: []
+abbreviation: scale.
+translations:
+  nb:
+    preferred_term: Intervallstandardisering
+definition: Changing the scale of a condition variable, without changing the relative distance between values.
+category: ...
+status: draft
+definition_type: adopted
+source: 
+  - title: 
+    section: 
+    year: 
+related_concepts: []
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: |
+   Scaling a condition variable in means to recode it to a unitless unbound scale
+   based on two reference levels, a lower (X0) and an upper (X100), 
+   that define the variable values to be coded as zero and one on the indicator scale, respectively.

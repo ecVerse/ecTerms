@@ -1,0 +1,27 @@
+id: EC0009
+preferred_term: Normalisation
+alternative_terms: Rescaling
+abbreviation: norm.
+translations:
+  nb:
+    preferred_term: skalering
+definition: The mathematical process of turning a condition variable into an indicator sensu SEEA EA.
+category: Methods
+status: draft
+definition_type: synthesised
+source: 
+  - title: 
+    section: 
+    year: 
+related_concepts:
+  - EC0006
+  - EC0010
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: |
+  Normalisation converts an ecosystem condition variable over to a common scale based on specified reference levels. Indicators are always on a unitless unit interval [0, 1]. The process of normalisation can include scaling, truncation, and transformation. 
+  Normalisation is frequently referred to as rescaling in the SEEA EA literature, 
+  but we avoid this terms because of the need to provide better differentiation between the three steps of the normalisation process, 
+  where scaling is one of them. 
+  

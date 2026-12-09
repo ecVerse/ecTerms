@@ -1,0 +1,21 @@
+id: EC0008
+preferred_term: Reference condition
+alternative_terms: []
+abbreviation: RC
+translations:
+  nb:
+    preferred_term: Referansetilstand
+definition: A reference level is the value of a variable at the reference condition, against which it is meaningful to compare past, present or future measured values of the variable.
+category: Reference conditions
+status: draft
+definition_type: adapted
+source: 
+  - title: SEEA EA 
+    section: §5.65
+    year: '2024'
+related_concepts:
+- EC0004
+broader_concepts: []
+introduced_in: 0.1.0
+modified_in: 0.1.0
+usage_note: It can be a purely theoretical construct or a real historical state. It does not need to be defined with any real data.
